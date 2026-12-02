@@ -31,11 +31,3 @@
 </div>
 
 ###
-
-<br clear="both">
-
-<div data-importer="image" align="center">
-  <img data-importer="image" height="600" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/Video%20Project%208.gif"  />
-</div>
-
-###
