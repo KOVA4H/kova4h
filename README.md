@@ -7,7 +7,7 @@
  ─────────────── 
 </div>
 
-★&#8195; &#8195;&#8195;&#8195; &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Mystery+Quest&pause=1000&background=2225341F&center=true&vCenter=true&repeat=false&width=435&lines=Hi!+This+is+my+README+page!%E2%98%86%E2%8B%86%EF%BD%A1%F0%96%A6%B9%C2%B0%E2%80%A7%E2%98%85)](https://git.io/typing-svg)&#8195; &#8195;&#8195;&#8195; &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;★
+&#8195; &#8195;&#8195;&#8195; &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Mystery+Quest&pause=1000&background=2225341F&center=true&vCenter=true&repeat=false&width=435&lines=Hi!+This+is+my+README+page!%E2%98%86%E2%8B%86%EF%BD%A1%F0%96%A6%B9%C2%B0%E2%80%A7%E2%98%85)](https://git.io/typing-svg)&#8195; &#8195;&#8195;&#8195; &#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;&#8195;
 
 <div align="center">
  ─────────────── 
