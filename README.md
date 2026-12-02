@@ -12,14 +12,30 @@
 <div align="center">
  ─────────────── 
 </div>
-<img data-importer="image" align="left" height="686" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/tuth.png"  />
+<img data-importer="image" align="left" height="650" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/tuth.png"  />
 
 ###
 
-<img data-importer="image" align="right" height="300" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/Video%20Project%206.gif"  />
+<img data-importer="image" align="right" height="290" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/Video%20Project%206.gif"  />
 
 ###
 
-<img data-importer="image" align="right" height="300" src="https://github.com/KOVA4H/BRUH/blob/main/22.gif?raw=true"  />
+<img data-importer="image" align="right" height="290" src="https://github.com/KOVA4H/BRUH/blob/main/22.gif?raw=true"  />
+
+###
+
+<br clear="both">
+
+<div data-importer="image" align="center">
+  <img data-importer="image" height="300" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/%D1%83%D0%B2%D1%83%D0%B2%D1%83%D0%B2.jpg"  />
+</div>
+
+###
+
+<br clear="both">
+
+<div data-importer="image" align="center">
+  <img data-importer="image" height="600" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/Video%20Project%208.gif"  />
+</div>
 
 ###
