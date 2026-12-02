@@ -12,3 +12,14 @@
 <div align="center">
  ─────────────── 
 </div>
+<img data-importer="image" align="left" height="686" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/tuth.png"  />
+
+###
+
+<img data-importer="image" align="left" height="300" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/Video%20Project%206.gif"  />
+
+###
+
+<img data-importer="image" align="left" height="300" src="https://github.com/KOVA4H/BRUH/blob/main/22.gif?raw=true"  />
+
+###
