@@ -11,8 +11,6 @@
 
 <div align="center">
  ─────────────── 
-</div>
-<img data-importer="image" align="left" height="650" src="https://raw.githubusercontent.com/KOVA4H/BRUH/refs/heads/main/tuth.png"  />
 
 ###
 
